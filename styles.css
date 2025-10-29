@@ -1,0 +1,70 @@
+/* === ESTILOS GLOBALES PARA TODAS LAS PÁGINAS === */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f7f9fc;
+  color: #222;
+}
+
+h1, h2, h3 {
+  color: #1a237e;
+}
+
+button {
+  background: #3949ab;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background: #283593;
+}
+
+/* === Tablas de resultados === */
+table {
+  border-collapse: collapse;
+  margin: 10px 0;
+  font-size: 0.95rem;
+  width: 100%;
+  max-width: 900px; /* ← Limita el ancho estándar */
+  text-align: center;
+}
+th, td {
+  border: 1px solid #aaa;
+  padding: 6px 8px;
+}
+thead {
+  background-color: #e3f2fd;
+  font-weight: bold;
+}
+
+/* Limita altura de tablas extensas con scroll */
+#resultados table {
+  max-height: 350px;
+  overflow-y: auto;
+  display: block;
+}
+
+/* === Gráficos === */
+canvas {
+  display: block;
+  margin: 20px auto;
+  width: 900px !important;   /* ← Tamaño estándar horizontal */
+  height: 420px !important;  /* ← Tamaño estándar vertical */
+  border: 1px solid #ddd;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 6px;
+}
+
+/* === Contenedores === */
+#resultados {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  border-radius: 8px;
+}

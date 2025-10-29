@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Correlación de Pearson</title>
+<link rel="stylesheet" href="../styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../scripts/correlation.js" defer></script>
+</head>
+<body>
+  <h1>Correlación de Pearson (r)</h1>
+
+  <section>
+    <h2>Ingresar datos</h2>
+    <p>Introduce listas de números separadas por comas. Deben tener la misma longitud.</p>
+    <div>
+      <label for="xInput"><strong>X:</strong></label><br>
+      <textarea id="xInput" rows="4" cols="60" placeholder="Ejemplo: 10, 12, 13, 15, 18"></textarea>
+    </div>
+    <div>
+      <label for="yInput"><strong>Y:</strong></label><br>
+      <textarea id="yInput" rows="4" cols="60" placeholder="Ejemplo: 8,  9,  11, 14, 16"></textarea>
+    </div>
+    <button id="calcular">Calcular correlación</button>
+  </section>
+
+  <section id="resultados">
+    <h2>Resultados</h2>
+    <pre id="salida"></pre>
+    <div id="tablaResumen"></div>
+
+    <h3>Gráfico</h3>
+    <p id="notaGrafico" style="margin:0;"></p>
+    <canvas id="graficoScatter" style="max-width: 900px;"></canvas>
+  </section>
+
+  <a href="../index.html">← Volver al menú</a>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Chi-cuadrado de independencia</title>
+<link rel="stylesheet" href="../styles.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../scripts/chi_square.js" defer></script>
+
+</head>
+<body>
+  <h1>Chi-cuadrado de independencia (χ²)</h1>
+
+  <section>
+    <h2>Configuración de tabla</h2>
+    <label>Filas: <input type="number" id="nFilas" min="2" value="2"></label>
+    <label>Columnas: <input type="number" id="nCols" min="2" value="2"></label>
+    <button id="generar">Generar tabla</button>
+  </section>
+
+  <section id="tabla-observada">
+    <h2>Frecuencias observadas</h2>
+    <div id="contenedor-tabla"></div>
+  </section>
+
+  <button id="calcular">Calcular χ²</button>
+
+  <section id="resultados">
+    <h2>Resultados</h2>
+    <pre id="salida"></pre>
+    <div id="tabla-esperada"></div>
+    <canvas id="graficoChi"></canvas>
+  </section>
+
+  <a href="../index.html">← Volver al menú</a>
+</body>
+</html>

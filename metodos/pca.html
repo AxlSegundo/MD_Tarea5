@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Análisis de Componentes Principales (PCA)</title>
+<link rel="stylesheet" href="../styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../scripts/pca.js" defer></script>
+</head>
+<body>
+  <h1>Análisis de Componentes Principales (PCA)</h1>
+
+  <section>
+    <h2>Ingresar datos</h2>
+    <p>Introduce una matriz de datos numéricos (filas = observaciones, columnas = variables).<br>
+    Los valores deben separarse por comas y las filas por saltos de línea.</p>
+
+    <textarea id="matriz" rows="8" cols="80" placeholder="Ejemplo:
+2.5, 2.4
+0.5, 0.7
+2.2, 2.9
+1.9, 2.2
+3.1, 3.0
+2.3, 2.7
+2, 1.6
+1, 1.1
+1.5, 1.6
+1.1, 0.9"></textarea><br>
+
+    <button id="calcular">Calcular PCA</button>
+  </section>
+
+  <section id="resultados">
+    <h2>Resultados</h2>
+    <pre id="salida"></pre>
+    <div id="tablaVar"></div>
+    <canvas id="graficoPCA" style="max-width:900px;"></canvas>
+  </section>
+
+  <a href="../index.html">← Volver al menú</a>
+</body>
+</html>

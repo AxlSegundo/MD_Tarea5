@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ANOVA de un factor</title>
+<link rel="stylesheet" href="../styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="../scripts/anova.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+
+</head>
+<body>
+  <h1>ANOVA de un factor</h1>
+
+  <section id="control-grupos">
+    <button id="agregar">➕ Agregar grupo</button>
+    <button id="eliminar">➖ Eliminar último grupo</button>
+  </section>
+
+  <section id="grupos">
+    <h2>Datos por grupo</h2>
+    <!-- Los grupos se agregan dinámicamente -->
+  </section>
+
+  <button id="calcular">Calcular ANOVA</button>
+
+  <section id="resultados">
+    <h2>Resultados</h2>
+    <pre id="salida"></pre>
+    <div id="tabla-anova"></div>
+
+    <div id="graficos">
+      <canvas id="graficoMedias"></canvas>
+      <canvas id="graficoDispersion"></canvas>
+    </div>
+  </section>
+
+  <a href="../index.html">← Volver al menú</a>
+</body>
+</html>
